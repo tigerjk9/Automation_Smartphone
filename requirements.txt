@@ -1,0 +1,3 @@
+# 설치 이름은 pure-python-adb 이고, 코드에서는 import ppadb 로 불러옵니다.
+# (pip install ppadb 는 다른 패키지라 동작하지 않습니다.)
+pure-python-adb==0.3.0.dev0
